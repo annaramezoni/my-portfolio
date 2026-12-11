@@ -7,22 +7,20 @@
   <link rel="stylesheet" href="styles.css" />
   <script
     src="https://kit.fontawesome.com/33e07c22c8.js"
-    crossorigin="anonymous"
-  ></script>
+    crossorigin="anonymous"></script>
 </head>
 <body>
   <!-- navbar, navigation menu -->
   <nav class="navbar">
-    <div>
+    <ul>
       <li class="navbar_first-item">
         <img
           class="my-avatar"
           src="./images/my-avatar-without-background.png"
-          alt="avatar picture"
-        />
+          alt="avatar picture" />
         <p class="my-name">Anna Ramezoni</p>
       </li>
-    </div>
+    </ul>
     <ul class="navbar_list">
       <li class="navbar_items"><a href="#about">About</a></li>
       <li class="navbar_items"><a href="#skills">Skills</a></li>
@@ -41,10 +39,10 @@
     <!-- social media -->
 
     <div class="social-media">
-      <a href="https://linkedin.com/in/anna-ramezoni"
+      <a aria-label="Anna's LinkedIn profile" href="https://linkedin.com/in/anna-ramezoni"
         ><i class="fa-brands fa-2x fa-linkedin"></i
       ></a>
-      <a href="https://github.com/annaramezoni"
+      <a aria-label="Anna's GitHub profile" href="https://github.com/annaramezoni"
         ><i class="fa-brands fa-2x fa-github"></i
       ></a>
     </div>
@@ -121,19 +119,18 @@
       <form
         class="contact_form"
         action="mailto:anna.ramezoni@gmail.com"
-        method="post"
-      >
+        method="post">
         <div class="form_input-container">
-          <label>Name:</label>
-          <input type="text" name="name" placeholder="enter your name" />
+          <label for="name">Name:</label>
+          <input id="name" type="text" name="name" placeholder="enter your name" />
         </div>
         <div class="form_input-container">
-          <label>Email:</label>
-          <input type="email" name="email" placeholder="enter your email" />
+          <label for="email">Email:</label>
+          <input id="email" type="email" name="email" placeholder="enter your email" />
         </div>
         <div class="form_input-container form_message">
-          <label>Message:</label>
-          <textarea placeholder="Type your message here"></textarea>
+          <label for="message">Message:</label>
+          <textarea id="message" placeholder="Type your message here"></textarea>
         </div>
 
         <input type="submit" value="Submit" />
