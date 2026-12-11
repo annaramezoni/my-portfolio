@@ -39,10 +39,14 @@
     <!-- social media -->
 
     <div class="social-media">
-      <a aria-label="Anna's LinkedIn profile" href="https://linkedin.com/in/anna-ramezoni"
+      <a
+        aria-label="Anna's LinkedIn profile"
+        href="https://linkedin.com/in/anna-ramezoni"
         ><i class="fa-brands fa-2x fa-linkedin"></i
       ></a>
-      <a aria-label="Anna's GitHub profile" href="https://github.com/annaramezoni"
+      <a
+        aria-label="Anna's GitHub profile"
+        href="https://github.com/annaramezoni"
         ><i class="fa-brands fa-2x fa-github"></i
       ></a>
     </div>
@@ -118,19 +122,33 @@
 
       <form
         class="contact_form"
-        action="mailto:anna.ramezoni@gmail.com"
-        method="post">
+        action="https://formspree.io/f/xaejenwd"
+        method="POST">
         <div class="form_input-container">
           <label for="name">Name:</label>
-          <input id="name" type="text" name="name" placeholder="enter your name" />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="enter your name"
+            required />
         </div>
         <div class="form_input-container">
           <label for="email">Email:</label>
-          <input id="email" type="email" name="email" placeholder="enter your email" />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="enter your email"
+            required />
         </div>
         <div class="form_input-container form_message">
           <label for="message">Message:</label>
-          <textarea id="message" placeholder="Type your message here"></textarea>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Type your message here"
+            required></textarea>
         </div>
 
         <input type="submit" value="Submit" />
