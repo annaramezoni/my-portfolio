@@ -277,12 +277,12 @@ main {
 
 @media screen and (max-width: 440px) {
   html {
-    font-size: 12px;
+    font-size: 10px;
   }
   main {
     width: 100%;
     margin-left: 0;
-    margin-bottom: 60px;
+    margin-bottom: 50px;
     padding: 20px;
   }
 
@@ -296,7 +296,7 @@ main {
     flex-direction: row;
     align-items: center;
     width: 100%;
-    height: 60px;
+    height: 50px;
     bottom: 0;
     right: 0;
     left: 0;
@@ -314,8 +314,8 @@ main {
   }
 
   .my-avatar {
-    width: 40px;
-    height: 40px;
+    width: 35px;
+    height: 35px;
     margin: 0px 10px 0px 5px;
   }
 
@@ -334,6 +334,13 @@ main {
     padding: 0px;
   }
 
+  .social-media i {
+    font-size: 1.5rem;
+  }
+
+  .burger-menu i {
+    font-size: 1.5rem;
+  }
   .navbar .burger-menu {
     display: inline-block;
     align-self: center;
@@ -343,7 +350,7 @@ main {
   .nav-mobile {
     display: none;
     position: fixed;
-    bottom: 70px;
+    bottom: 60px;
     right: 10px;
     width: 40%;
     background-color: var(--background-color-sidebar);
